@@ -7,7 +7,7 @@ This repo is a fork of `JosiahHands/numberGame`. Cloudflare deploys the live sit
 When you edit this repo and are asked to "make a pull request", open it from this fork into `JosiahHands/numberGame`, with base `main`:
 
 ```sh
-gh pr create -R JosiahHands/numberGame --base main --head Wardcode-frame:<branch>
+gh pr create -R JosiahHands/numberGame --base main --head CaminoPresley:<branch>
 ```
 
 Do not merge it. The owner reviews and merges every pull request.
